@@ -1,0 +1,2 @@
+## 3. Install the API's packages, the stealth browsers and a virtual screen
+The browsers (real Google Chrome for Patchright, Camoufox's Firefox) and `Xvfb` install in the background while the model downloads (next cell); the API starts once they are in. A browser that fails to install is left out of the ladder, the rest still works.

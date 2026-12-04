@@ -1,0 +1,32 @@
+Seekr
+Copyright 2026 The Seekr contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It includes no third-party code or model weights. At run time, the Kaggle notebook
+downloads and uses the following components, each under its own license:
+
+- Inkling 2 Mini (https://huggingface.co/thinkingmachines/Inkling-2-Mini) by Thinking
+  Machines - Apache License 2.0; the GGUF files used are published by ggml-org
+  (https://huggingface.co/ggml-org).
+- llama.cpp (https://github.com/ggml-org/llama.cpp) - MIT License.
+- cloudflared (https://github.com/cloudflare/cloudflared) - Apache License 2.0.
+- Patchright (https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) - Apache License 2.0.
+  The notebook uses it to install Google Chrome, which is under Google's own terms of service.
+- Camoufox (https://github.com/CloverLabsAI/camoufox) - Python package: MIT License; the browser
+  (a Firefox build): Mozilla Public License 2.0.
+- PyMuPDF (https://github.com/pymupdf/PyMuPDF) - GNU AGPL 3.0 or a commercial license from
+  Artifex. Seekr only imports it at run time to read PDFs and does not distribute it; check the
+  AGPL's terms before offering a modified box as a network service to others.
+- Python packages installed by the notebook: FastAPI (MIT), Uvicorn (BSD-3-Clause),
+  HTTPX (BSD-3-Clause), Pydantic (MIT), curl_cffi (MIT), ddgs (MIT), trafilatura
+  (Apache 2.0), markdownify (MIT), lxml (BSD-3-Clause), Beautiful Soup (MIT),
+  Pillow (MIT-CMU).
+
+Optional online services, each under its own terms: Firecrawl (https://firecrawl.dev),
+Jina Reader (https://jina.ai/reader), the Internet Archive's Wayback Machine, FxTwitter,
+ntfy.sh, the search engines queried through ddgs, ngrok (if you configure it as a tunnel) and your own
+SearXNG instance.
+
+Users are responsible for complying with these licenses and terms, and with the terms of the
+sites they fetch, for their use case.

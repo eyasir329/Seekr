@@ -1,0 +1,42 @@
+name: Bug report
+description: A crash, hang, error message or option that doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please don't paste your BOX_TOKEN, API keys, proxy list or tunnel URL, and remove private data from logs.
+        For a report that cites badly or misses good sources, use the "Research quality" form. For a site that can't be read, use "Page can't be read".
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and client output
+      description: The `box_client.py` command (or API request) you ran and its output.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: kaggle-log
+    attributes:
+      label: Kaggle log
+      description: The relevant part of the notebook's log (the cell that failed, or the lines around the error).
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "`python box_client.py --version`, and the box's `version` from `python box_client.py --health`."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Your PC
+      description: Operating system and `python --version`.

@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
+    open-pull-requests-limit: 3
+    # the requirements are lower bounds and CI installs the newest versions anyway; raising a minimum would only drop
+    # Python 3.10, which the client and the tests support. Only bump what a range excludes
+    versioning-strategy: increase-if-necessary

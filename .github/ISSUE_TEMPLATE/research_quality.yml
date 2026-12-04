@@ -1,0 +1,40 @@
+name: Research quality
+description: A report or answer that cites wrongly, misses good sources, uses stale pages or invents something
+labels: [quality]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports are what make Seekr better. **Never include personal or confidential data.**
+  - type: input
+    id: question
+    attributes:
+      label: Question
+      description: The question you asked, and the date you asked it (freshness depends on it).
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Command or mode
+      options: [research --mode report (default), research --mode answer, ask, extract, chat with web_search, other]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: Quote the sentence(s) of the report that are wrong or unsupported, and say what the right answer or source would be.
+    validations:
+      required: true
+  - type: textarea
+    id: meta
+    attributes:
+      label: meta.json (parts)
+      description: "From the bundle: `intent`, `queries`, `skipped` and `citation_check` show what the planner chose and what was left out."
+      render: json
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "The box's `version` from `python box_client.py --health`."

@@ -1,0 +1,2 @@
+## 8. Serve until the deadline or until idle
+Checks every 30 s, restarts the API, model server, virtual screen or tunnel if they die, and stops the box after `IDLE_STOP_MIN` minutes without requests (a running research job counts as activity) so the weekly GPU quota is not wasted. Stop early with **Cancel run**.

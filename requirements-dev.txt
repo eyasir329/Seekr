@@ -1,0 +1,4 @@
+# To run the tests and build the notebook on your PC (Python 3.10+).
+-r requirements-box.txt
+pytest>=8.0
+ruff>=0.5

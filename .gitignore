@@ -1,0 +1,31 @@
+# secrets: never commit your box token or proxy lists
+.box_token
+.box_url
+*.token
+.env
+proxies.txt
+
+# research output and local test material
+research/
+pages/
+test_out/
+# results of dev/live_suite.py and dev/agent_check.py
+tests-live/
+agent-check/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+*.egg-info/
+
+# notebooks / editors / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

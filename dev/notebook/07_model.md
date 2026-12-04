@@ -1,0 +1,2 @@
+## 4. The model and llama.cpp (released CUDA build; compiled only as a fallback)
+The quant is chosen from the repo's real file list: the biggest one that fits the GPUs. The model downloads while llama.cpp is fetched.

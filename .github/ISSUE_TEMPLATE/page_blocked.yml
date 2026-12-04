@@ -1,0 +1,36 @@
+name: Page can't be read
+description: A public page that every method of the fetch ladder fails on, or that comes back as a block page or junk
+labels: [fetch]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Some sites refuse every datacenter address, whatever the browser does (see docs/anti-bot.md#limits).
+        A report is most useful when the page opens in a normal browser **without logging in**.
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: A public page, no login needed. Remove tracking parameters and anything personal.
+    validations:
+      required: true
+  - type: textarea
+    id: attempts
+    attributes:
+      label: What the ladder tried
+      description: "`python box_client.py fetch URL` output, or the page's `attempts` from meta.json (method, block reason, seconds)."
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: setup
+    attributes:
+      label: Your setup
+      options:
+        - label: FIRECRAWL_API_KEY is set
+        - label: PROXIES (residential) is set
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: "The box's `version` from `python box_client.py --health`."
