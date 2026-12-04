@@ -788,4 +788,5 @@ def test_client_and_box_carry_the_newest_release_number():
     root = Path(__file__).resolve().parents[2]
     newest = re.search(r"^## (\d+\.\d+\.\d+) ", (root / "CHANGELOG.md").read_text(encoding="utf-8"), re.M).group(1)
     client = re.search(r'^__version__ = "([^"]+)"', (root / "box_client.py").read_text(encoding="utf-8"), re.M).group(1)
-    assert server.VERSION == client == newest
+    cited = re.search(r'^version: "([^"]+)"', (root / "CITATION.cff").read_text(encoding="utf-8"), re.M).group(1)
+    assert server.VERSION == client == cited == newest

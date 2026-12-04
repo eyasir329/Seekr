@@ -13,8 +13,9 @@ First release as **Seekr**, in its own repository (previously *llm-search-box*).
 - **Version numbers.** `python box_client.py --version` prints the client's release, and `/health` reports the box's
   as `version`. A test keeps both in step with this changelog.
 - **Repository.** Added a contributing guide, security policy, code of conduct, NOTICE (third-party licenses), issue
-  forms (bug, research quality, page can't be read, feature), a pull request template, Dependabot, and
-  [docs/development.md](docs/development.md). The README now has a diagram of how a question is answered.
+  forms (bug, research quality, page can't be read, feature), a pull request template, Dependabot, citation metadata
+  (`CITATION.cff`) and [docs/development.md](docs/development.md). The README now has a diagram of how a question is
+  answered, and its quick start downloads the notebook and client from the latest release.
 - **Notebook intro:** it no longer says DSpark speculative decoding is used when it measures faster; it has been off by
   default since 3.0.0.
 - **The question now comes before the sources as well as after them** (`/ask`, answer and report jobs). In the live suite

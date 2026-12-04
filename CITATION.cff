@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Seekr in your work, please cite it as below."
+title: "Seekr: cited web research on a free Kaggle GPU box"
+type: software
+authors:
+  - name: "The Seekr contributors"
+repository-code: "https://github.com/eyasir329/Seekr"
+url: "https://github.com/eyasir329/Seekr"
+license: Apache-2.0
+version: "3.0.1"
+date-released: "2026-12-04"
+abstract: >-
+  Seekr runs a local LLM (Inkling 2 Mini on llama.cpp) on Kaggle's free 2×T4 GPUs and gives it the web:
+  it plans searches across several engines, reads pages through an anti-bot fetch ladder, chooses its
+  sources, and writes Markdown reports whose citations and figures are checked against the pages they cite.
+keywords:
+  - deep research
+  - web research
+  - large language models
+  - llama.cpp
+  - web scraping
+  - citations

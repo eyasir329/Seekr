@@ -86,8 +86,8 @@ several times with each variant. One run decides nothing at temperature 1.0.
 ## Releasing
 
 1. Move the *Unreleased* entries of `CHANGELOG.md` under a new `## X.Y.Z — YYYY-MM-DD` heading.
-2. Set the same number in `box_client.py` (`__version__`) and `dev/box/server.py` (`VERSION`). A test checks that
-   all three agree.
+2. Set the same number in `box_client.py` (`__version__`), `dev/box/server.py` (`VERSION`) and `CITATION.cff`
+   (`version`, and `date-released`). A test checks that all four agree.
 3. `python dev/build_nb.py`, then run the tests, and the live suite on a box running the new notebook.
 4. Commit, tag `vX.Y.Z`, push the tag, and create a GitHub release with the changelog entry. Attach `seekr.ipynb` and
    `box_client.py`, so users can download just those two files.

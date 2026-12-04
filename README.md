@@ -97,11 +97,11 @@ flowchart LR
     W["write with [n] citations<br/>then check every figure"]
     L["llama-server<br/>Inkling 2 Mini"]
     API --> P --> S --> F --> Q --> W
-    Q -. "what is still missing?" .-> S
+    Q -.->|"what is still missing?"| S
     P & W -.-> L
   end
-  C -- "HTTPS tunnel<br/>(address found via a signed ntfy.sh post)" --> API
-  W -- "bundle: report.md · sources/ · images/ · meta.json" --> C
+  C -->|"HTTPS tunnel<br/>(address found via a signed ntfy.sh post)"| API
+  W -->|"bundle: report.md · sources/ · images/ · meta.json"| C
 ```
 
 1. **Plan.** The model turns the question into search queries. It also decides how fresh the pages must be, and
@@ -120,11 +120,14 @@ has the details.
 
 ## Quick start
 
-1. Kaggle: import [`seekr.ipynb`](seekr.ipynb), set **Accelerator → GPU T4 ×2** and **Internet → On**,
-   and add the secret `BOX_TOKEN` (16+ characters). Optional secrets: `FIRECRAWL_API_KEY`, `PROXIES`, `SEARXNG_URL`,
-   `JINA_API_KEY`, `HF_TOKEN`.
-2. **Save Version → Save & Run All**, and wait for **BOX READY** (about 10 minutes the first time).
-3. On your PC, next to `box_client.py`, create a file `.box_token` holding the same token, then run:
+1. Download [`seekr.ipynb`](https://github.com/eyasir329/Seekr/releases/latest/download/seekr.ipynb) and
+   [`box_client.py`](https://github.com/eyasir329/Seekr/releases/latest/download/box_client.py) from the
+   [latest release](https://github.com/eyasir329/Seekr/releases/latest).
+2. Kaggle: import `seekr.ipynb`, set **Accelerator → GPU T4 ×2** and **Internet → On**, and add the secret
+   `BOX_TOKEN` (16+ characters). Optional secrets: `FIRECRAWL_API_KEY`, `PROXIES`, `SEARXNG_URL`, `JINA_API_KEY`,
+   `HF_TOKEN`.
+3. **Save Version → Save & Run All**, and wait for **BOX READY** (about 10 minutes the first time).
+4. On your PC, next to `box_client.py`, create a file `.box_token` holding the same token, then run:
 
 ```bash
 python box_client.py research "your question"                 # cited report + sources + images
